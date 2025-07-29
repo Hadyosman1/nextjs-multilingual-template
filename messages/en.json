@@ -1,0 +1,127 @@
+{
+  "Metadata": {
+    "title": "Your Partner"
+  },
+  "CTA": "Book Now",
+  "Header": {
+    "navLinks": {
+      "about": "About",
+      "contact": "Contact",
+      "services": "Services"
+    }
+  },
+  "ContactUsSection": {
+    "label": "Contact Us",
+    "heading": "Get in Touch",
+    "catchyHeading": "Let’s Start a Conversation",
+    "subtitle": "Whether you have a question, want to start a project, or just want to say hi, our team is ready to help.",
+    "steps": [
+      "Tell us about your needs",
+      "We’ll get back to you quickly",
+      "Let’s build something great together"
+    ],
+    "reassure": "We respond within 24 hours. Your information is safe with us.",
+    "formTitle": "Send us a message",
+    "confidential": "Your information is kept confidential.",
+    "description": "We'd love to hear from you!",
+    "phone": "+1 234 567 890",
+    "email": "info@example.com",
+    "form": {
+      "name": "Your Name",
+      "email": "Your Email",
+      "message": "Your Message",
+      "submit": "Send Message",
+      "subject": "Subject"
+    }
+  },
+  "HomePage": {
+    "hero": {
+      "label": "Professional Consulting Services",
+      "title": {
+        "firstLine": "Transform Your Business with",
+        "secondLine": "Expert Consulting"
+      },
+      "description": "Get personalized consulting solutions that drive growth, optimize operations, and unlock your business potential with our proven expertise.",
+      "learnMore": "Learn More",
+      "stats": [
+        {
+          "title": "Years Experience",
+          "value": "5+"
+        },
+        {
+          "title": "Success Rate",
+          "value": "95%"
+        },
+        {
+          "title": "Happy Clients",
+          "value": "300+"
+        }
+      ]
+    },
+    "about": {
+      "label": "About Us",
+      "heading": "Your Partner",
+      "description": {
+        "intro": "We are a specialized business consulting firm focused on empowering entrepreneurs at every stage:",
+        "points": [
+          "Launching a new venture, expanding an existing one, or managing digital transformation.",
+          "Offering practical, experience-based solutions grounded in market knowledge.",
+          "Supporting strategic decision-making with confidence and clarity.",
+          "Understanding your vision, goals, and challenges from the inside out."
+        ],
+        "outro": "We believe success begins with the right partner—one who shares your ambitions and walks with you toward sustainable growth."
+      }
+    },
+    "services": {
+      "heading": "Our Services",
+      "servicesItems": {
+        "marketResearch": {
+          "title": "Market Research",
+          "description": "Understand the target market, competition, and trends to build a strong foundation."
+        },
+        "feasibilityStudy": {
+          "title": "Feasibility Study",
+          "description": "Comprehensive analysis of business viability, costs, and profitability."
+        },
+        "technicalStudy": {
+          "title": "Technical Study",
+          "description": "Evaluation of technical requirements and operational setup for your project."
+        },
+        "coaching": {
+          "title": "Expert Coaching",
+          "description": "One-on-one sessions with industry experts to guide your business decisions."
+        },
+        "businessModeling": {
+          "title": "Business Modeling",
+          "description": "Develop and validate effective business models tailored to your goals."
+        },
+        "businessConsulting": {
+          "title": "Business Consulting",
+          "description": "Custom strategies and advice to grow and scale your business effectively."
+        },
+        "investorPitch": {
+          "title": "Investor Pitch Preparation",
+          "description": "Craft compelling pitch decks and presentations for investors."
+        },
+        "saasStrategy": {
+          "title": "SaaS Strategy Alignment",
+          "description": "Bridge the gap between business strategy and tech teams in SaaS projects."
+        }
+      }
+    }
+  },
+  "Footer": {
+    "companyName": "Your Partner",
+    "description": "Empowering businesses with expert consulting solutions",
+    "quickLinks": "Quick Links",
+    "about": "About Us",
+    "services": "Services",
+    "contact": "Contact",
+    "contactInfo": "Contact Info",
+    "phone": "+1 234 567 890",
+    "email": "info@yourpartner.com",
+    "address": "123 Business Street, City",
+    "followUs": "Follow Us",
+    "rightsReserved": "All rights reserved."
+  }
+}
