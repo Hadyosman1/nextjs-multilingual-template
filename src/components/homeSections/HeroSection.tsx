@@ -1,7 +1,11 @@
-import Image from "next/image";
 import heroImage from "@/../public/hero.webp";
+import { Link } from "@/i18n/navigation";
+import { BookOpenText, CalendarCheck } from "lucide-react";
 import { getTranslations } from "next-intl/server";
-import { CalendarCheck, BookOpenText } from "lucide-react";
+import Image from "next/image";
+import type { SVGProps } from "react";
+import BookingButton from "../BookingButton";
+import { Button } from "../ui/button";
 
 export default async function HeroSection() {
   const t = await getTranslations("HomePage.hero");
@@ -50,7 +54,7 @@ export default async function HeroSection() {
             />
             <Button
               size="lg"
-              className="group h-12 max-w-[230px] grow rounded-3xl md:text-lg duration-300 hover:scale-103"
+              className="group h-12 max-w-[230px] grow rounded-3xl duration-300 hover:scale-103 md:text-lg"
               variant="secondary"
               asChild
             >
@@ -92,10 +96,6 @@ export default async function HeroSection() {
   );
 }
 
-import type { SVGProps } from "react";
-import BookingButton from "../BookingButton";
-import { Link } from "@/i18n/navigation";
-import { Button } from "../ui/button";
 function FluentColorRibbonStar20(props: SVGProps<SVGSVGElement>) {
   return (
     <svg
