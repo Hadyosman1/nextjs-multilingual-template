@@ -6,7 +6,7 @@ export default function ContactUsSection() {
   const t = useTranslations("ContactUsSection");
 
   return (
-    <section className="bg-card/40 relative overflow-hidden py-20 md:py-28">
+    <section id="contact" className="bg-card/40 relative overflow-hidden py-20 md:py-28">
       <div className="relative z-10 container mx-auto grid max-w-5xl grid-cols-1 items-stretch gap-14 md:grid-cols-2 md:gap-24">
         {/* Info Side */}
         <div className="flex h-full flex-col justify-center">
